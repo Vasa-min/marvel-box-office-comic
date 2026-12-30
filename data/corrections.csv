@@ -1,0 +1,6 @@
+Movie_ID,Field,New_Value,Reason,Source_URL,Checked_On
+M22,Worldwide_Gross_USD,2799000000,"Raw figure includes the September 2026 Encore re-release ($143.4M). The original run is used so films are compared like for like.",https://en.wikipedia.org/wiki/Avengers_Endgame:_Encore,2026-12-29
+M22,Domestic_Gross_USD,858400000,"Raw figure minus the $40.1M earned by Encore in the US and Canada.",https://en.wikipedia.org/wiki/Avengers_Endgame:_Encore,2026-12-29
+M34,Production_Budget_USD,446100000,"UK filings show $556.8M spent and $110.7M reimbursed. The net cost is used.",https://pixeltwelve.com/articles/deadpool-wolverine-production-cost-disney-filings,2026-12-29
+M39,Worldwide_Gross_USD,1542781225,"Updated to the second weekend (27 Dec 2026). Still in cinemas.",https://www.boxofficemojo.com/title/tt21357150/,2026-12-29
+M39,Domestic_Gross_USD,637032645,"Updated to the second weekend (27 Dec 2026). Still in cinemas.",https://www.boxofficemojo.com/title/tt21357150/,2026-12-29

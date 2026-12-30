@@ -1,0 +1,40 @@
+﻿Movie_ID,Movie_Name,Franchise,Release_Date,Release_Year,MCU_Phase,Director,Lead_Character,Movie_Type,Endgame_Era,COVID_Flag,Genre,Runtime_Min,Missing_Reason,IMDb_ID
+M01,Iron Man,Marvel Cinematic Universe,2008-05-02,2008,1,Jon Favreau,Iron Man,New property,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt0371746
+M02,The Incredible Hulk,Marvel Cinematic Universe,2008-06-13,2008,1,Louis Leterrier,Hulk,New property,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt0800080
+M03,Iron Man 2,Marvel Cinematic Universe,2010-05-07,2010,1,Jon Favreau,Iron Man,Sequel,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt1228705
+M04,Thor,Marvel Cinematic Universe,2011-05-06,2011,1,Kenneth Branagh,Thor,New property,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt0800369
+M05,Captain America: The First Avenger,Marvel Cinematic Universe,2011-07-22,2011,1,Joe Johnston,Captain America,New property,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt0458339
+M06,The Avengers,Marvel Cinematic Universe,2012-05-04,2012,1,Joss Whedon,Ensemble,Avengers team-up,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt0848228
+M07,Iron Man 3,Marvel Cinematic Universe,2013-05-03,2013,2,Shane Black,Iron Man,Sequel,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt1300854
+M08,Thor: The Dark World,Marvel Cinematic Universe,2013-11-08,2013,2,Alan Taylor,Thor,Sequel,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt1981115
+M09,Captain America: The Winter Soldier,Marvel Cinematic Universe,2014-04-04,2014,2,Anthony and Joe Russo,Captain America,Sequel,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt1843866
+M10,Guardians of the Galaxy,Marvel Cinematic Universe,2014-08-01,2014,2,James Gunn,Guardians,New property,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt2015381
+M11,Avengers: Age of Ultron,Marvel Cinematic Universe,2015-05-01,2015,2,Joss Whedon,Ensemble,Avengers team-up,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt2395427
+M12,Ant-Man,Marvel Cinematic Universe,2015-07-17,2015,2,Peyton Reed,Ant-Man,New property,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt0478970
+M13,Captain America: Civil War,Marvel Cinematic Universe,2016-05-06,2016,3,Anthony and Joe Russo,Captain America,Sequel,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt3498820
+M14,Doctor Strange,Marvel Cinematic Universe,2016-11-04,2016,3,Scott Derrickson,Doctor Strange,New property,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt1211837
+M15,Guardians of the Galaxy Vol. 2,Marvel Cinematic Universe,2017-05-05,2017,3,James Gunn,Guardians,Sequel,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt3896198
+M16,Spider-Man: Homecoming,Marvel Cinematic Universe,2017-07-07,2017,3,Jon Watts,Spider-Man,New property,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt2250912
+M17,Thor: Ragnarok,Marvel Cinematic Universe,2017-11-03,2017,3,Taika Waititi,Thor,Sequel,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt3501632
+M18,Black Panther,Marvel Cinematic Universe,2018-02-16,2018,3,Ryan Coogler,Black Panther,New property,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt1825683
+M19,Avengers: Infinity War,Marvel Cinematic Universe,2018-04-27,2018,3,Anthony and Joe Russo,Ensemble,Avengers team-up,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt4154756
+M20,Ant-Man and the Wasp,Marvel Cinematic Universe,2018-07-06,2018,3,Peyton Reed,Ant-Man,Sequel,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt5095030
+M21,Captain Marvel,Marvel Cinematic Universe,2019-03-08,2019,3,Anna Boden and Ryan Fleck,Captain Marvel,New property,Pre-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt4154664
+M22,Avengers: Endgame,Marvel Cinematic Universe,2019-04-26,2019,3,Anthony and Joe Russo,Ensemble,Avengers team-up,Endgame,No,,,Genre and runtime not yet collected (TMDB),tt4154796
+M23,Spider-Man: Far From Home,Marvel Cinematic Universe,2019-07-02,2019,3,Jon Watts,Spider-Man,Sequel,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt6320628
+M24,Black Widow,Marvel Cinematic Universe,2021-07-09,2021,4,Cate Shortland,Black Widow,New property,Post-Endgame,Yes,,,Genre and runtime not yet collected (TMDB),tt3480822
+M25,Shang-Chi and the Legend of the Ten Rings,Marvel Cinematic Universe,2021-09-03,2021,4,Destin Daniel Cretton,Shang-Chi,New property,Post-Endgame,Yes,,,Genre and runtime not yet collected (TMDB),tt9376612
+M26,Eternals,Marvel Cinematic Universe,2021-11-05,2021,4,Chloe Zhao,Ensemble,New property,Post-Endgame,Yes,,,Genre and runtime not yet collected (TMDB),tt9032400
+M27,Spider-Man: No Way Home,Marvel Cinematic Universe,2021-12-17,2021,4,Jon Watts,Spider-Man,Sequel,Post-Endgame,Yes,,,Genre and runtime not yet collected (TMDB),tt10872600
+M28,Doctor Strange in the Multiverse of Madness,Marvel Cinematic Universe,2022-05-06,2022,4,Sam Raimi,Doctor Strange,Sequel,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt9419884
+M29,Thor: Love and Thunder,Marvel Cinematic Universe,2022-07-08,2022,4,Taika Waititi,Thor,Sequel,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt10648342
+M30,Black Panther: Wakanda Forever,Marvel Cinematic Universe,2022-11-11,2022,4,Ryan Coogler,Shuri,Sequel,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt9114286
+M31,Ant-Man and the Wasp: Quantumania,Marvel Cinematic Universe,2023-02-17,2023,5,Peyton Reed,Ant-Man,Sequel,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt10954600
+M32,Guardians of the Galaxy Vol. 3,Marvel Cinematic Universe,2023-05-05,2023,5,James Gunn,Guardians,Sequel,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt6791350
+M33,The Marvels,Marvel Cinematic Universe,2023-11-10,2023,5,Nia DaCosta,Captain Marvel,Sequel,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt10676048
+M34,Deadpool & Wolverine,Marvel Cinematic Universe,2024-07-26,2024,5,Shawn Levy,Deadpool and Wolverine,Sequel,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt6263850
+M35,Captain America: Brave New World,Marvel Cinematic Universe,2025-02-14,2025,5,Julius Onah,Captain America,Sequel,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt14513804
+M36,Thunderbolts*,Marvel Cinematic Universe,2025-05-02,2025,5,Jake Schreier,Ensemble,New property,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt20969586
+M37,The Fantastic Four: First Steps,Marvel Cinematic Universe,2025-07-25,2025,6,Matt Shakman,Fantastic Four,New property,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt10676052
+M38,Spider-Man: Brand New Day,Marvel Cinematic Universe,2026-07-31,2026,6,Destin Daniel Cretton,Spider-Man,Sequel,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt22084616
+M39,Avengers: Doomsday,Marvel Cinematic Universe,2026-12-18,2026,6,Anthony and Joe Russo,Ensemble,Avengers team-up,Post-Endgame,No,,,Genre and runtime not yet collected (TMDB),tt21357150

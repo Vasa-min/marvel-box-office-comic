@@ -1,0 +1,6 @@
+TMDB_ID,IMDb_ID,Movie_Name,Release_Date,Director,Runtime_Min,Production_Budget_USD,Worldwide_Gross_USD,Domestic_Gross_USD,Critic_Score,Checked_On
+,tt21357150,Avengers: Doomsday,2026-12-18,Anthony and Joe Russo,165,400000000,1542781225,637032645,39,2026-12-29
+,,Avengers: Secret Wars,2027-12-17,Anthony and Joe Russo,,,,,,2026-12-30
+,,X-Men,2028-05-05,Jake Schreier,,,,,,2026-12-30
+,,Ghost Rider,2028-07-28,Shawn Levy,,,,,,2026-12-30
+,,Black Panther 3,2028-12-15,Ryan Coogler,,,,,,2026-12-30

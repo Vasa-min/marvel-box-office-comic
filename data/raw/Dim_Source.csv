@@ -1,0 +1,9 @@
+﻿Source_ID,Source_Name,URL,Collected_On,Evidence_Class
+S01,The Numbers: MCU franchise page,https://www.the-numbers.com/movies/franchise/Marvel-Cinematic-Universe,2026-12-24,Aggregator; budgets are estimates
+S02,"Wikipedia: dates, phases, directors",https://en.wikipedia.org/wiki/Infinity_Saga,2026-12-21,Secondary reference
+S03,A Digital Boom: Rotten Tomatoes scores,https://adigitalboom.com/culture/marvel-movies-ranked-rotten-tomatoes/,2026-12-22,Secondary copy of scores; spot-check on Rotten Tomatoes
+S04,ScreenCrush: CinemaScore list,https://screencrush.com/avengers-doomsday-cinemascore/,2026-12-24,Entertainment journalism
+S05,TheWrap: MCU budgets,https://thewrap.com/marvel-movie-mcu-box-office-rank-captain-america-avengers-hulk,2026-12-25,Entertainment journalism
+S06,The Numbers: Deadpool & Wolverine film page,https://www.the-numbers.com/movie/Deadpool-and-Wolverine-(2024),2026-12-25,Differs from S01 (filings show 556.8M gross cost)
+S07,Wikipedia: box office,https://en.wikipedia.org/wiki/Infinity_Saga,2026-12-21,Rounded; stored copy may be older
+S08,Box Office Mojo: Doomsday,https://www.boxofficemojo.com/title/tt21357150/,2026-12-25,Preliminary

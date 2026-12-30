@@ -1,0 +1,14 @@
+Copyright (c) 2026 Vasanth. All rights reserved.
+
+This repository is public so that it can be viewed, for example by recruiters
+and teachers. No licence is granted to copy, modify, publish, distribute, sell
+or submit this code, its design or its artwork as your own work, in whole or in
+part, without written permission from the author.
+
+This does not limit rights that GitHub's Terms of Service give to its users, or
+rights that the law gives you.
+
+Not covered by this notice, because they belong to others:
+- Film data, which belongs to the sources named on the "Data and method" page
+- The Barlow and Bangers fonts, under the SIL Open Font License (see static/)
+- Python packages listed in requirements.txt, under their own licences
